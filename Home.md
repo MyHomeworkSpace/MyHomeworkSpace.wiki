@@ -1,1 +1,1 @@
-You probably want to go [here](http://planhubdev.planhub.me).
+You probably want to go [here](http://planhubdev.readme.io).
